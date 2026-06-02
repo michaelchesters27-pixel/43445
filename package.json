@@ -1,0 +1,16 @@
+{
+  "name": "xauusd-smart-entry-finder-v1-5",
+  "version": "1.5.0",
+  "private": true,
+  "description": "XAUUSD Smart Entry Finder V1.5: low-noise execution layer powered by the Smart Money Machine with flashing/alarm live trade ideas.",
+  "engines": {
+    "node": "20.x",
+    "npm": ">=10 <11"
+  },
+  "scripts": {
+    "build": "node -e \"console.log('XAUUSD Smart Entry Finder V1.5 static build ready')\"",
+    "start": "node -e \"console.log('Static Netlify project - no local server required')\""
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}

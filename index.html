@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>XAUUSD Smart Entry Finder V1.5</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div id="app" class="app">
+      <header>
+        <div>
+          <p class="eyebrow">XAUUSD Smart Entry Finder V1.5</p>
+          <h1>XAUUSD Smart Entry Finder</h1>
+          <p class="sub">Low-noise execution layer for the Smart Money Machine. It turns locked supply/demand, CHoCH/BOS, institutional confidence and machine-plotted liquidity into one clear trade idea or NO TRADE. Live trade ideas flash and sound until they trigger, expire, cancel or pass.</p>
+        </div>
+        <div class="headerActions">
+          <div class="livePill">⚙ server scheduled</div>
+          <button id="forceScan">↻ Force server scan</button>
+        </div>
+      </header>
+      <div id="error" class="error hidden"></div>
+      <main id="content">
+        <section class="card"><h2>Loading machine data...</h2><p class="muted">Connecting to Supabase and the Netlify server functions.</p></section>
+      </main>
+    </div>
+    <script src="app.js"></script>
+  </body>
+</html>
